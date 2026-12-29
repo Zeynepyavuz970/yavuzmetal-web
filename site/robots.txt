@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /data/kur-cache.json
+
+Sitemap: https://hurdakablom.com/sitemap.xml

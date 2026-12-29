@@ -1,0 +1,111 @@
+{
+  "gruplar": [
+    {
+      "ad": "Kablo hurdası",
+      "kalemler": [
+        {
+          "ad": "Soyulmuş bakır kablo",
+          "not": "Parlak, temiz bakır tel"
+        },
+        {
+          "ad": "Hurda bakır kablo (yüksek randıman)",
+          "not": "%70 ve üzeri bakır"
+        },
+        {
+          "ad": "Enerji / tesisat kablosu",
+          "not": "NYM, NYAF, TTR vb."
+        },
+        {
+          "ad": "NYY / antigron kablo",
+          "not": "Kalın kesitli yer altı kablosu"
+        },
+        {
+          "ad": "Kalın kesit bakır kablo",
+          "not": "Kalın kesitli tek ve çok damarlı kablolar"
+        },
+        {
+          "ad": "FE 180 bakır kablo",
+          "not": "Yangına dayanıklı halojen free kablo"
+        },
+        {
+          "ad": "Solar DC bakır kablo",
+          "not": "Güneş enerjisi santrali kabloları"
+        },
+        {
+          "ad": "Hurda bakır pano kablosu",
+          "not": "Pano ve atölye içi ince kablolar"
+        },
+        {
+          "ad": "Karışık / soyulmamış kablo",
+          "not": "Ayrıştırılmamış karışık kablo"
+        },
+        {
+          "ad": "Data / telefon kablosu",
+          "not": "Cat5, Cat6, telefon kablosu"
+        },
+        {
+          "ad": "Bakır zayıf akım kablosu",
+          "not": "İnce damarlı sinyal kabloları"
+        },
+        {
+          "ad": "Alüminyum kablo",
+          "not": "Alüminyum iletkenli kablo"
+        },
+        {
+          "ad": "Alüminyum orta gerilim kablo",
+          "not": "OG enerji kabloları"
+        },
+        {
+          "ad": "Hurda alüminyum Alpek kablo",
+          "not": "Havai hat Alpek kablosu"
+        },
+        {
+          "ad": "Hurda alüminyum tek damar AG kablo",
+          "not": "Alçak gerilim tek damar"
+        },
+        {
+          "ad": "Alüminyum kalın kesit kablo",
+          "not": "Kalın kesitli alüminyum enerji kablosu"
+        }
+      ]
+    },
+    {
+      "ad": "Bakır",
+      "kalemler": [
+        {
+          "ad": "Lama bakır / bara",
+          "not": "Pano imalat atığı lama, bara ve parça bakır"
+        },
+        {
+          "ad": "Bobin / emaye tel",
+          "not": "Motor ve trafo sargısı"
+        },
+        {
+          "ad": "Hurda bakır (karışık)",
+          "not": "Boru, levha, parça"
+        },
+        {
+          "ad": "Sarı (pirinç) hurda",
+          "not": "Musluk, vana, armatür"
+        }
+      ]
+    },
+    {
+      "ad": "Alüminyum",
+      "kalemler": [
+        {
+          "ad": "Alüminyum profil",
+          "not": "Doğrama ve yapı profili"
+        },
+        {
+          "ad": "Alüminyum sac / levha",
+          "not": "Temiz alüminyum sac"
+        },
+        {
+          "ad": "Alüminyum döküm",
+          "not": "Motor bloğu, jant vb."
+        }
+      ]
+    }
+  ]
+}

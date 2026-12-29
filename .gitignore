@@ -1,0 +1,16 @@
+# Gizli ayarlar
+smtp-ayar.php
+.env
+*.key
+*.pem
+
+# Sunucuda oluşan dosyalar
+site/data/*
+!site/data/.htaccess
+
+# Yedekler ve geçici dosyalar
+*.zip
+*.bak
+*.log
+__pycache__/
+.DS_Store

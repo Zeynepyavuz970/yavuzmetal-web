@@ -1,0 +1,42 @@
+# --- Yavuz Metal: guvenlik ve hiz ayarlari ---
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+# HTTPS'e ve www'siz adrese yonlendir (SSL kurulduktan sonra calisir)
+# SSL calistigi dogrulaninca asagidaki 3 satirin basindaki # isaretini kaldirin:
+# RewriteCond %{HTTPS} off [OR]
+# RewriteCond %{HTTP_HOST} ^www\. [NC]
+# RewriteRule ^ https://hurdakablom.com%{REQUEST_URI} [L,R=301]
+# Eski WordPress adreslerini ana sayfaya yonlendir
+RewriteRule ^(wp-admin|wp-login\.php|wp-content|xmlrpc\.php) / [L,R=301]
+# Gizli dosyalara erisimi engelle
+RewriteRule (^|/)\. - [F]
+</IfModule>
+
+<FilesMatch "\.(json|md|py|sh|log|bak|sql)$">
+  Require all denied
+</FilesMatch>
+<Files "piyasa-yedek.json">
+  Require all granted
+</Files>
+
+<IfModule mod_headers.c>
+# Header always set Strict-Transport-Security "max-age=31536000"
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=()"
+Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self';"
+<FilesMatch "\.(css|js|svg|woff2|png|jpg|webp)$">
+  Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+<FilesMatch "\.(html|json)$">
+  Header set Cache-Control "public, max-age=600"
+</FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>
